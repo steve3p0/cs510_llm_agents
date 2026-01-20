@@ -4,7 +4,7 @@ import dspy
 from dspy.utils import download
 from sentence_transformers import SentenceTransformer
 
-
+# Assignment 1
 def main():
     # ----------------------------
     # 1. Configure DSPy LM
